@@ -1,18 +1,17 @@
-Hello!
 
 <!-- Animated Typing Header (Centered) -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=👋+Hi%2C+I'm+Siddhi;💻+Python+%26+Web+Developer;🌱+Lifelong+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=👋+Hi%2C+I'm+Siddhi;💻+Python+%26+Web+Developer;🎬+Beginner+Video+Editor;📸+Photographer;🌱+Lifelong+Learner" alt="Typing SVG" />
 </h1>
 
 ---
 
 ### ⚡ About Me  
 - 🔭 Currently building: **Working website** (Built using HTML)  
-- 🌱 Learning: **C Programming, JavaScript, Databases, Data Structures**  
+- 🌱 Learning: **C Programming, JavaScript, Databases, Data Structures, Video Editing & Photography**  
 - 💬 Ask me about: **Python (Pandas, Data Visualisation), HTML, MySQL**  
 - 📫 How to reach me: **shresthasiddhi882@gmail.com**  
-- 🎯 Hobbies & Interests: *Reading books | Listening to music | Crochet | Coding | Learning new things*  
+- 🎯 Hobbies & Interests: *Reading books | Listening to music | Crochet | Coding | Photography | Video Editing | Learning new things*  
 
 ---
 
